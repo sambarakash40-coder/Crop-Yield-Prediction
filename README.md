@@ -65,7 +65,7 @@ The model performance is evaluated using:
 
 1. Clone the repository
 
-git clone https://github.com/sambarakash40-code/Crop-Yield-Prediction.git
+git clone https://github.com/sambarakash40-coder/Crop-Yield-Prediction
 
 2. Open the project folder
 
