@@ -1,30 +1,60 @@
-🌾 Crop Yield Prediction Using Historical Agricultural Data
+🌾 CROP YIELD PREDICTION USING HISTORICAL AGRICULTURAL DATA
 
-A Machine Learning project that predicts crop yield using historical agricultural data and the Random Forest Regression algorithm.
+__________________________________
 
-📌 Project Overview
+🤖 Machine Learning | Python | Random Forest Regression | Streamlit
 
-This project analyzes agricultural factors such as crop type, land area, rainfall, temperature, and fertilizer usage to predict crop yield.
+A machine learning web application that predicts crop yield based on historical agricultural data. Users can enter crop details and agricultural parameters to estimate crop yield through an interactive web interface.
 
-The model is developed using Python and Scikit-learn.
+<p align="center">🚀 Live Application:
+https://crop-yield-prediction-7rom6jn5x3bzfkkaurravu.streamlit.app/
 
-🎯 Objectives
+</p>---
+
+🌐 LIVE DEMO
+
+Try the application online:
+
+👉 "Crop Yield Prediction – Open Web App" (https://crop-yield-prediction-7rom6jn5x3bzfkkaurravu.streamlit.app/)
+
+
+📌 PROJECT OVERVIEW
+
+Agriculture plays an important role in the economy. Predicting crop yield can help understand how different agricultural factors influence production.
+
+This project uses a Random Forest Regression model to estimate crop yield using the following input features:
+
+- Crop Type
+- Area (ha)
+- Rainfall (mm)
+- Temperature (°C)
+- Fertilizer (kg)
+
+The application is developed using Python, Scikit-learn and Streamlit.
+
+__________________________________
+
+🎯 PROJECT OBJECTIVES
 
 - Predict crop yield using historical agricultural data.
-- Analyze the relationship between agricultural factors and crop production.
-- Apply Random Forest Regression for prediction.
-- Evaluate model performance using standard metrics.
+- Analyze important agricultural parameters.
+- Apply machine learning techniques to agricultural prediction.
+- Build an interactive web application.
+- Demonstrate the practical use of data science in agriculture.
 
-🛠️ Technologies Used
+🛠️ TECHNOLOGIES USED
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Machine Learning
-- Random Forest Regression
+Technology| Purpose
+Python| Programming language
+Pandas| Data manipulation
+NumPy| Numerical operations
+Scikit-learn| Machine learning
+Random Forest| Prediction algorithm
+Streamlit| Web application
+GitHub| Source code management
+Streamlit Community Cloud| Application deployment
 
-📂 Project Structure
+📂 PROJECT STRUCTURE
 
 Crop-Yield-Prediction/
 │
@@ -34,77 +64,103 @@ Crop-Yield-Prediction/
 ├── Project_Report.pdf
 └── README.md
 
-📊 Dataset Information
 
-The dataset contains 100 sample records from the project report.
+📊 DATASET INFORMATION
+
+The project uses a sample agricultural dataset containing 100 records.
 
 Feature| Description
 Crop| Type of crop
-Area (ha)| Agricultural land area
-Rainfall (mm)| Rainfall received
-Temperature (°C)| Growing temperature
+Area (ha)| Land area
+Rainfall (mm)| Rainfall amount
+Temperature (°C)| Temperature
 Fertilizer (kg)| Fertilizer quantity
-Yield| Actual crop production
+Yield| Crop yield
 
-🤖 Machine Learning Algorithm
+__________________________________
+
+🤖 MACHINE LEARNING ALGORITHM
 
 Random Forest Regression
 
-The dataset is divided into:
+Random Forest Regression is an ensemble machine learning algorithm that combines multiple decision trees to generate predictions.
 
-- 80% Training Data
-- 20% Testing Data
+The project uses an 80:20 training and testing split.
 
-The model performance is evaluated using:
+Model evaluation metrics:
 
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 - R² Score
 
-⚙️ Installation and Usage
+💻 APPLICATION FEATURES
+
+- 🌱 Crop selection
+- 📐 Agricultural land area input
+- 🌧️ Rainfall input
+- 🌡️ Temperature input
+- 🧪 Fertilizer quantity input
+- 📈 Crop yield prediction
+- 📱 Interactive and mobile-friendly interface
+
+⚙️ RUN THE PROJECT LOCALLY
 
 1. Clone the repository
 
-git clone https://github.com/sambarakash40-coder/Crop-Yield-Prediction
+git clone https://github.com/sambarakash40-coder/Crop-Yield-Prediction.git
 
-2. Open the project folder
+2. Navigate to the project folder
 
 cd Crop-Yield-Prediction
 
-3. Install required libraries
+3. Install dependencies
 
 pip install -r requirements.txt
 
-4. Run the project
+4. Run the application
 
-python app.py
+streamlit run app.py
 
-📈 Expected Output
+The application will open in your browser.
 
-The program displays:
+__________________________________
 
-- Dataset information
-- Model evaluation metrics
-- Actual vs. predicted yield
-- Example crop yield prediction
+🚀 DEPLOYMENT
 
-🚀 Future Scope
+This project is deployed using Streamlit Community Cloud and connected to GitHub.
 
-- Develop a web-based prediction application.
-- Include soil quality and irrigation data.
+Live Application:
+
+https://crop-yield-prediction-7rom6jn5x3bzfkkaurravu.streamlit.app/
+
+🔮 FUTURE ENHANCEMENTS
+
 - Use larger real-world agricultural datasets.
-- Compare different machine learning algorithms.
+- Include soil quality and irrigation information.
+- Add more machine learning algorithms.
+- Improve prediction accuracy using additional agricultural features.
+- Add interactive data visualizations.
 
-👨‍🎓 Author
+⚠️ DISCLAIMER
+
+This project is developed for academic and educational demonstration purposes. Predictions are estimates based on the supplied sample dataset and are not guaranteed real-world farming outcomes.
+
+__________________________________
+
+👨‍💻 AUTHOR
 
 Akash Sambar
 
 B.Sc. Data Science Student
+University of Mumbai
 
-📄 Project Report
+📄 PROJECT DOCUMENTATION
 
-Refer to "Project_Report.pdf" for detailed project documentation.
+Refer to "Project_Report.pdf" for detailed project documentation, methodology, implementation and results.
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+⭐ If you find this project interesting, don't forget to star the repository!
+
+GitHub Repository:
+https://github.com/sambarakash40-coder/Crop-Yield-Prediction
